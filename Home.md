@@ -10,7 +10,7 @@ tar cvzf movit_db_backup.tar.gz dump
 # MongoDB restore
 ```bash
 # Extract the archive (will create the dump directory)
-tax xvzf movit_db_backup.tar.gz
+tar xvzf movit_db_backup.tar.gz
 # Make sure backend if disabled when updating (it is using the database)
 sudo systemctl stop movit_backend.service 
 # Restore the DB (from the dump directory)
