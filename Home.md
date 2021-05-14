@@ -20,3 +20,22 @@ mongorestore
 # Re-Start backend
 sudo systemctl start movit_backend.service 
 ```
+
+# MongoDB (Re) Install from scratch
+```bash
+# Remove MongoDB from system
+sudo apt-get remove mongodb
+# Cleanup database files 
+sudo rm -rf /var/lib/mongodb
+# Re-Install MongoDB
+sudo apt-get install mongodb
+# Enable MongoDB
+sudo systemctl enable mongodb
+# Start MongoDB
+sudo systemctl start mongodb
+# Init MOvIT database
+cd ~/MOvITPlus/MOvIT-Detect-Backend/
+sudo node initDatabase.js
+```
+
+
