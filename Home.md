@@ -120,6 +120,8 @@ network={
 
 ```
 
+> As an alternative, you can use the local browser and use the frontend to configure the WiFi client at URL : http://localhost.
+
 ### Step 4: Reboot
 
 ```bash
