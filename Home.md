@@ -137,7 +137,7 @@ To get the IP address.
 You can now connect to this IP address to connect to the frontend.
 
 
-## Option 2 : Re-activate hotspot (hostapd) on wlan1
+## Option 3 : Re-activate hotspot (hostapd) on wlan1
 
 ### Step 1 : Connect the USB WiFi dongle to the Raspberry Pi
 
