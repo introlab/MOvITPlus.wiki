@@ -168,14 +168,32 @@ wpa_pairwise=TKIP CCMP
 rsn_pairwise=CCMP
 ```
 
-### Step 3: Enable hostapd
+### Step 3 : Modify dnsmasq to use wlan1
+
+```bash
+sudo nano /etc/dnsmasq.conf
+```
+
+Go to the end of the file (line 685) and change the interface from wlan0 to wlan1
+```bash
+interface=lo,wlan1
+no-dhcp-interface=lo
+bind-interfaces
+server=8.8.8.8
+domain-needed
+bogus-priv
+dhcp-range=192.168.10.50,192.168.10.150,12h
+
+```
+
+### Step 4: Enable hostapd
 
 ```bash
 sudo systemctl enable hostapd.service 
 sudo systemctl start hostapd.service
 ```
 
-### Step 4: Reboot
+### Step 5: Reboot
 
 ```bash
 sudo reboot
