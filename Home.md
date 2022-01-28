@@ -137,6 +137,50 @@ To get the IP address.
 You can now connect to this IP address to connect to the frontend.
 
 
+## Option 2 : Re-activate hotspot (hostapd) on wlan1
+
+### Step 1 : Connect the USB WiFi dongle to the Raspberry Pi
+
+### Step 2 : Modify the hostapd configuration for wlan1
+
+```bash
+sudo nano /etc/hostapd/hostapd.conf
+```
+Use this config:
+
+```bash
+ctrl_interface=/var/run/hostapd
+ctrl_interface_group=0
+country_code=CA
+interface=wlan1
+driver=nl80211
+ssid=Movit-NOCONF
+hw_mode=g
+channel=11
+ieee80211d=1
+wmm_enabled=0
+macaddr_acl=0
+auth_algs=1
+wpa=2
+wpa_passphrase=movitplus
+wpa_key_mgmt=WPA-PSK
+wpa_pairwise=TKIP CCMP
+rsn_pairwise=CCMP
+```
+
+### Step 3: Enable hostapd
+
+```bash
+sudo systemctl enable hostapd.service 
+sudo systemctl start hostapd.service
+```
+
+### Step 4: Reboot
+
+```bash
+sudo reboot
+````
+
 
 
 
