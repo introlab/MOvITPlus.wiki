@@ -38,7 +38,7 @@ cd ~/MOvITPlus/MOvIT-Detect-Backend/
 sudo node initDatabase.js
 ```
 
-#WiFi Debug
+# WiFi Debug
 
 ## Step 1: Change Hotspot to 5GHz
 Modify file : **/etc/hostapd/hostapd.conf**
