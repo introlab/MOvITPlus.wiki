@@ -41,7 +41,13 @@ sudo node initDatabase.js
 # WiFi Debug
 
 ## Step 1: Change Hotspot to 5GHz
-Modify file : **/etc/hostapd/hostapd.conf**
+
+
+```bash
+sudo nano /etc/hostapd/hostapd.conf
+```
+Use this config:
+
 ```bash
 ctrl_interface=/var/run/hostapd
 ctrl_interface_group=0
