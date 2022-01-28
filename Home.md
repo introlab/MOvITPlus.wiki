@@ -105,18 +105,24 @@ sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
 Configure with:
 ```bash
+country=CA
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+ap_scan=1
 
+update_config=1
+network={
+	ssid="<ENTER SSID NAME HERE>"
+	psk=<ENTER PASSWORD HERE>
+}
 
 ```
 
-
-
 > Step 4: Reboot
-Then reboot:
+
 ```bash
 sudo reboot
 ````
-> You can remove the USB WiFi dongle.
+> Step 5: You can remove the USB WiFi dongle.
 
 Once rebooted, open a terminal and type:
 
