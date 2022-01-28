@@ -82,12 +82,14 @@ sudo reboot
 
 > You need a keyboard / monitor for these steps.
 
-> Step1: Disable hostapd
+### Step1: Disable hostapd
+
 ```bash
 sudo systemctl stop hostapd.service 
 sudo systemctl disable hostapd.service
 ```
-> Step2: Update network interface configuration 
+### Step2: Update network interface configuration
+
 ```bash
 sudo nano /etc/dhcpcd.conf
 ```
@@ -99,7 +101,8 @@ nohook wpa_supplicant
 ```
 > Save file with CTRL-X, answer yes to save file
 
-> Step 3: Configure the client to connect to the local network
+### Step 3: Configure the client to connect to the local network
+
 ```bash
 sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
 ```
@@ -117,12 +120,12 @@ network={
 
 ```
 
-> Step 4: Reboot
+### Step 4: Reboot
 
 ```bash
 sudo reboot
 ````
-> Step 5: You can remove the USB WiFi dongle.
+### Step 5: You can remove the USB WiFi dongle.
 
 Once rebooted, open a terminal and type:
 
