@@ -71,6 +71,8 @@ rsn_pairwise=CCMP
 
 ```
 
+> Save file with CTRL-X, answer yes to save file
+
 Then reboot:
 ```bash
 sudo reboot
