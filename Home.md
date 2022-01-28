@@ -82,13 +82,13 @@ sudo reboot
 
 > You need a keyboard / monitor for these steps.
 
-### Step1: Disable hostapd
+### Step 1: Disable hostapd
 
 ```bash
 sudo systemctl stop hostapd.service 
 sudo systemctl disable hostapd.service
 ```
-### Step2: Update network interface configuration
+### Step 2: Update network interface configuration
 
 ```bash
 sudo nano /etc/dhcpcd.conf
