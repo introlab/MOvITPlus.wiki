@@ -86,4 +86,26 @@ sudo systemctl stop hostapd.service
 sudo systemctl disable hostapd.service
 ```
 > Step2: 
+```bash
+sudo nano /etc/dhcpcd.conf
+```
+Change the last lines (wpa0 to wpa1):
+```
+interface wlan1
+static ip_address=192.168.10.1/24
+nohook wpa_supplicant
+```
+> Save file with CTRL-X, answer yes to save file
+
+Then reboot:
+```bash
+sudo reboot
+````
+> You can remove the USB WiFi dongle.
+
+
+
+
+
+
 
