@@ -80,6 +80,8 @@ sudo reboot
 
 ## Option 2 : Remove hotspot (hostapd) and configure wlan0 as a client 
 
+> You need a keyboard / monitor for these steps.
+
 > Step1: Disable hostapd
 ```bash
 sudo systemctl stop hostapd.service 
@@ -103,7 +105,14 @@ sudo reboot
 ````
 > You can remove the USB WiFi dongle.
 
+Once rebooted, open a terminal and type:
 
+```bash
+sudo ifconfig
+````
+To get the IP address.
+
+You can now connect to this IP address to connect to the frontend.
 
 
 
