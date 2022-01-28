@@ -87,7 +87,7 @@ sudo reboot
 sudo systemctl stop hostapd.service 
 sudo systemctl disable hostapd.service
 ```
-> Step2: 
+> Step2: Update network interface configuration 
 ```bash
 sudo nano /etc/dhcpcd.conf
 ```
@@ -99,6 +99,19 @@ nohook wpa_supplicant
 ```
 > Save file with CTRL-X, answer yes to save file
 
+> Step 3: Configure the client to connect to the local network
+```bash
+sudo nano /etc/wpa_supplicant/wpa_supplicant.conf
+```
+Configure with:
+```bash
+
+
+```
+
+
+
+> Step 4: Reboot
 Then reboot:
 ```bash
 sudo reboot
