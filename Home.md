@@ -78,5 +78,12 @@ Then reboot:
 sudo reboot
 ````
 
+## Option 2 : Remove hotspot (hostapd) and configure wlan0 as a client 
 
+> Step1: Disable hostapd
+```bash
+sudo systemctl stop hostapd.service 
+sudo systemctl disable hostapd.service
+```
+> Step2: 
 
